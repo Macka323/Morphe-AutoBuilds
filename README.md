@@ -34,22 +34,10 @@ A sophisticated, automated pipeline that assembles installable Android applicati
 
 ---
 
-## ⚡ At a Glance
-
-> **Note:** This repository hosts **no downloadable files**. Builds are produced automatically every day at 06:00 UTC for personal use. See the [Disclaimer](#️-disclaimer--legal) below.
-
-### 📱 Supported Apps & Architectures
-
-The full list of supported apps lives in [`patch-config.json`](patch-config.json) (100 apps and growing). Each app can target `arm64-v8a`, `armeabi-v7a`, and/or `universal` builds, configured in [`arch-config.json`](arch-config.json).
-
-*( Legend: ✅ = Available / ❌ = Not configured )*
-
 ### 📲 Obtainium Import URLs
 
 Click any **Import** link below on Android with [Obtainium](https://github.com/ImranR98/Obtainium) installed to add that app directly. Each link uses a version-agnostic `apkFilterRegEx` so future releases are matched automatically.
 
-<details>
-<summary>Show Obtainium import links (103 packages)</summary>
 
 | App | Architecture | Patch Source | APK Filter Regex | Obtainium |
 | --- | --- | --- | --- | --- |
@@ -153,13 +141,29 @@ Click any **Import** link below on Android with [Obtainium](https://github.com/I
 | Wps Office | `universal` | `morphe-patches` | `^wps\-office-universal-morphe\-patches-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522cn.wps.moffice_eng%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Wps%2520Office%2520%2528morphe-patches%252C%2520universal%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Ewps%255C%255C%255C%255C-office-universal-morphe%255C%255C%255C%255C-patches-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
 | Xodo | `universal` | `morphe-patches` | `^xodo-universal-morphe\-patches-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.xodo.pdf.reader%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Xodo%2520%2528morphe-patches%252C%2520universal%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Exodo-universal-morphe%255C%255C%255C%255C-patches-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
 | Xrecorder | `universal` | `morphe-patches` | `^xrecorder-universal-morphe\-patches-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522videoeditor.videorecorder.screenrecorder%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Xrecorder%2520%2528morphe-patches%252C%2520universal%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Exrecorder-universal-morphe%255C%255C%255C%255C-patches-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
-| Youtube | `universal` | `morphe` | `^youtube-universal-morphe-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.google.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Youtube%2520%2528morphe%252C%2520universal%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Eyoutube-universal-morphe-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
-| Youtube Music | `arm64-v8a` | `morphe` | `^youtube\-music-arm64\-v8a-morphe-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.google.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Youtube%2520Music%2520%2528morphe%252C%2520arm64-v8a%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Eyoutube%255C%255C%255C%255C-music-arm64%255C%255C%255C%255C-v8a-morphe-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
-| Youtube Music | `armeabi-v7a` | `morphe` | `^youtube\-music-armeabi\-v7a-morphe-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.google.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Youtube%2520Music%2520%2528morphe%252C%2520armeabi-v7a%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Eyoutube%255C%255C%255C%255C-music-armeabi%255C%255C%255C%255C-v7a-morphe-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
+| Youtube | `universal` | `morphe` | `^youtube-universal-morphe-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Youtube%2520%2528morphe%252C%2520universal%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Eyoutube-universal-morphe-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
+| Youtube Music | `arm64-v8a` | `morphe` | `^youtube\-music-arm64\-v8a-morphe-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Youtube%2520Music%2520%2528morphe%252C%2520arm64-v8a%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Eyoutube%255C%255C%255C%255C-music-arm64%255C%255C%255C%255C-v8a-morphe-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
+| Youtube Music | `armeabi-v7a` | `morphe` | `^youtube\-music-armeabi\-v7a-morphe-v.*\.apk$` | <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252FMacka323%252FMorphe-AutoBuilds%2522%252C%2522author%2522%253A%2522Macka323%2522%252C%2522name%2522%253A%2522Youtube%2520Music%2520%2528morphe%252C%2520armeabi-v7a%2529%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255Eyoutube%255C%255C%255C%255C-music-armeabi%255C%255C%255C%255C-v7a-morphe-v.%252A%255C%255C%255C%255C.apk%2524%255C%2522%252C%255C%2522autoApkFilterByArch%255C%2522%253Afalse%252C%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%257D%2522%257D">Import</a> |
+
+---
+
+<details>
+<summary><strong>⚡ At a Glance & Supported Apps</strong></summary>
+
+## ⚡ At a Glance
+
+> **Note:** This repository hosts **no downloadable files**. Builds are produced automatically every day at 06:00 UTC for personal use. See the [Disclaimer](#️-disclaimer--legal) below.
+
+### 📱 Supported Apps & Architectures
+
+The full list of supported apps lives in [`patch-config.json`](patch-config.json) (100 apps and growing). Each app can target `arm64-v8a`, `armeabi-v7a`, and/or `universal` builds, configured in [`arch-config.json`](arch-config.json).
+
+*( Legend: ✅ = Available / ❌ = Not configured )*
 
 </details>
 
----
+<details>
+<summary><strong>✨ Key Features</strong></summary>
 
 ## ✨ Key Features
 
@@ -173,7 +177,10 @@ This repository utilizes a robust Python-based pipeline to ensure high reliabili
 * **Auto-Signing:** All APKs are signed with a consistent public keystore, making them ready to install immediately.
 * **Clean Release Cycle:** Previous releases are replaced rather than archived, preventing clutter and making it easy for external managers (like Orion) to track updates.
 
----
+</details>
+
+<details>
+<summary><strong>🛠️ Repository Structure</strong></summary>
 
 ## 🛠️ Repository Structure
 
@@ -195,7 +202,10 @@ Morphe-AutoBuilds/
 
 ```
 
----
+</details>
+
+<details>
+<summary><strong>⚙️ Configuration Guide</strong></summary>
 
 ## ⚙️ Configuration Guide
 
@@ -429,7 +439,10 @@ stops immediately with an explicit error instead of downloading the store's
 latest APK and refusing to sign an unpatched result — that usually means the
 app's patch source dropped support (or was never updated) for that package.
 
----
+</details>
+
+<details>
+<summary><strong>🚀 Local Build Instructions</strong></summary>
 
 ## 🚀 Local Build Instructions
 
@@ -479,9 +492,10 @@ python -m src
 
 ```
 
+</details>
 
-
----
+<details>
+<summary><strong>🔄 GitHub Actions Workflows</strong></summary>
 
 ## 🔄 GitHub Actions Workflows
 
@@ -500,9 +514,10 @@ python -m src
 * Force specific APK versions.
 * Option to update the public release or just build artifacts.
 
+</details>
 
-
----
+<details>
+<summary><strong>🤝 Contributing</strong></summary>
 
 ## 🤝 Contributing
 
@@ -515,7 +530,10 @@ Contributions to improve the toolchain or add support for new apps are welcome.
 5. **Push** to the branch (`git push origin feature/new-app`).
 6. **Open** a Pull Request.
 
----
+</details>
+
+<details>
+<summary><strong>⚠️ Disclaimer & Legal</strong></summary>
 
 ## ⚠️ Disclaimer & Legal
 
@@ -527,6 +545,8 @@ Contributions to improve the toolchain or add support for new apps are welcome.
 * **Your responsibility:** You are responsible for complying with the licenses and terms of service of the apps and build sources you choose to use. Do not redistribute builds in ways that violate those terms.
 * **Use at your own risk:** Builds are generated automatically from third-party sources and may contain experimental features.
 * **GmsCore:** Morphe's MicroG-RE is required for these non-root apps to function correctly.
+
+</details>
 
 ---
 
